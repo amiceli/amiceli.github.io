@@ -1,10 +1,10 @@
 pre-commit:
-  parallel: true
-  jobs:
-    - name: biome
-      run: "npm run lint"
+    parallel: true
+    jobs:
+        - name: biome
+          run: "npm run lint"
 
 commit-msg:
-  jobs:
-    - name: commitlint
-      run: 'npx --no-install commitlint --edit $1'
+    jobs:
+        - name: commitlint
+          run: "npx --no-install commitlint --edit $1"
